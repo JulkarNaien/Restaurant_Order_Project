@@ -1,7 +1,7 @@
 # Restaurant Orders Analysis Report
 
-**Author:** [Your Name]  
-**Date:** [Insert Date]  
+**Author:** Julkar Naien Rakib  
+**Date:** September 9, 2025 
 
 ---
 
